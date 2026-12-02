@@ -1,5 +1,18 @@
-# 💫 About Me:
-I’m currently working on web development ,machine learning, genrative AI, deep learning, neural networks, langchain, langraph ,RAG and LLM projects.<br><br>I’m looking to collaborate on web development, machine learning, and data-driven projects where I can contribute my experience with Python, JavaScript, React, Node.js, and model building while learning from other developers.<br><br>I’m looking for help with growing my skills in backend engineering, machine learning, and building reliable applications. I’m especially interested in learning from people with experience taking projects from an idea through deployment.<br><br>I’m currently learning Machine Learning, Generative AI, LangChain, LangGraph, deep learning, neural networks, LLMs, and DSA. I’m also building on my experience with data preprocessing, feature engineering, classification models, and model evaluation.<br><br>Ask me about my web development projects, machine learning experiments, hackathon work, or leading a student development team. I’m happy to talk about React, Node.js, MongoDB, data analysis, and the DSA problems I’ve worked through.<br><br>Fun fact I’m studying Engineering Physics at IIT Patna and have solved over 150 problems across LeetCode, GeeksforGeeks, and Codeforces. I earned OBC AIR 5,475 in JEE Advanced, OBC AIR 5,389 in JEE Main, and AIR 15 in AMUEEE. I’ve also helped lead development of the Infinito sports-fest platform, which supported more than 1,200 registrations across 15 events. I love to participate in Hackathons eventhough I haven't been to a large scale one yet
+# About Me
+
+👋 Hey, I’m **Mohammad Owais Ansari**, an Engineering Physics student at **IIT Patna** who enjoys building software and exploring AI.
+
+- 💻 Building projects in **Web development, Machine Learning, and Generative AI**
+- 🧠 Exploring **Deep Learning, Computer Vision, Neural Networks, LLMs, RAG, LangChain, and LangGraph**
+- 🛠️ Working with **C++, Python, JavaScript, React, Node.js**, and machine learning workflows
+- 🤝 Open to collaborating on **Web and AI/ML**
+- 🏆 Solved **200+ DSA problems** across LeetCode, GeeksforGeeks, and Codeforces
+- 🚀 Helped lead development of the **Infinito sports-fest platform**, supporting **1,200+ registrations across 15 events**
+- 🚀 Sub-Coordinated management of the flagship events of **Celesta IIT Patna 2026**, tech-fest in IIT Patna.
+- 🎯 Earned **OBC AIR 5,475 in JEE Advanced 2025**, **OBC AIR 5,389 in JEE Main 2025**, and **AIR 15 in AMUEEE 2025**
+- ⚡ I enjoy participating in hackathons and am looking forward to taking on larger-scale events
+
+Ask me about my projects, hackathon experience, or the technologies I’m learning!
 
 
 ## 🌐 Socials:
