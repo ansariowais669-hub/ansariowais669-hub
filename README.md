@@ -1,6 +1,6 @@
 # About Me
 
-👋 Hey, I’m **Mohammad Owais Ansari**, an Engineering Physics student at **IIT Patna** who enjoys building software and exploring AI.
+👋 Hey, I’m **Mohammad Owais Ansari**, a Bachelor of Technology (Engineering Physics) student at **IIT Patna** who enjoys building software and exploring AI.
 
 - 💻 Building projects in **Web development, Machine Learning, and Generative AI**
 - 🧠 Exploring **Deep Learning, Computer Vision, Neural Networks, LLMs, RAG, LangChain, and LangGraph**
